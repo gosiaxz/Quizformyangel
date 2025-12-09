@@ -1,0 +1,137 @@
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: 'Comic Sans MS', 'Comic Sans', 'Chalkboard', cursive, sans-serif;
+    color: #4B0082;
+    min-height: 100vh;
+    background: #f3e5f5;
+}
+
+.background {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: url('zdjecie1.jpg') center/cover no-repeat;
+    filter: blur(8px);
+    z-index: -1;
+}
+
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 30px;
+    background: rgba(225, 190, 231, 0.96);
+    border-radius: 30px;
+    box-shadow: 0 15px 40px rgba(147, 112, 219, 0.4);
+    position: relative;
+    z-index: 1;
+    border: 3px solid #D8BFD8;
+}
+
+h1 {
+    text-align: center;
+    color: #800080;
+    font-size: 2.6em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 6px rgba(255, 182, 229, 0.6);
+}
+
+.timer {
+    text-align: center;
+    font-size: 1.6em;
+    font-weight: bold;
+    color: #9932CC;
+    margin-bottom: 25px;
+    background: rgba(255,255,255,0.7);
+    padding: 8px;
+    border-radius: 15px;
+}
+
+#question {
+    font-size: 1.6em;
+    text-align: center;
+    margin: 30px 0;
+    color: #4B0082;
+    font-weight: bold;
+}
+
+.option {
+    background: #E6E6FA;
+    color: #4B0082;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 1.3em;
+    transition: all 0.3s;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(138, 43, 226, 0.2);
+    border: 2px solid #DDA0DD;
+}
+
+.option:hover {
+    background: #D8BFD8;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(138, 43, 226, 0.4);
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.7);
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+.modal-content {
+    background: #fff;
+    padding: 40px;
+    border-radius: 30px;
+    text-align: center;
+    max-width: 90%;
+    box-shadow: 0 20px 50px rgba(128, 0, 128, 0.5);
+    border: 4px solid #FFB6C1;
+}
+
+#modal-text {
+    font-size: 1.7em;
+    color: #800080;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+#modal-buttons button {
+    background: #FF69B4;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-size: 1.4em;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 10px;
+}
+
+#modal-buttons button:hover { background: #FF1493; }
+
+#modal-try-again {
+    background: #BA55D3 !important;
+}
+
+#modal-try-again:hover {
+    background: #9932CC !important;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    h1 { font-size: 2em; }
+    #question { font-size: 1.35em; }
+    .option { font-size: 1.15em; padding: 18px; }
+    .timer { font-size: 1.4em; }
+    #modal-text { font-size: 1.4em; }
+    #modal-buttons button { font-size: 1.2em; padding: 12px 30px; }
+}
